@@ -1,7 +1,5 @@
 # Weekly LinkedIn Content Scheduler
 
-**Status:** Live and running
-
 ## What this actually does
 
 Think of this as your personal content assistant. Every week, it takes a handful of topic ideas you've jotted down, turns them into properly written LinkedIn posts, and then posts them for you on the right days — all without you lifting a finger after the initial setup. You just drop topics into a spreadsheet whenever inspiration strikes, and the rest happens on its own.
